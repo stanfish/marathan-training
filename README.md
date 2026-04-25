@@ -68,6 +68,11 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser. Log in using Google or Strava, link your accounts, click "Sync Strava Runs", and get coaching from Gemini!
 
+## 🧠 Customizing the AI Coach Prompt
+If you want to change how the AI analyzes your runs, adjust its tone, or ask it to focus on specific metrics (like pace strategies or nutrition), you can easily modify the prompt instructions sent to the Gemini model.
+
+Open `src/actions/analyze.ts` and look for the `prompt` variable (around Line 46). Any changes you save here will take effect immediately the next time you click "Generate AI Analysis" in your browser!
+
 ## 🛠️ Built With
 * [Next.js (App Router)](https://nextjs.org/)
 * [NextAuth.js](https://next-auth.js.org/)
